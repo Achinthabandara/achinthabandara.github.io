@@ -13,4 +13,6 @@ code {
 
 html {
   scroll-behavior: smooth;
+  /* Just clears the 70px fixed navbar; .header margin-top provides the visual gap */
+  scroll-padding-top: 72px;
 }

@@ -1,8 +1,36 @@
 {
   "projects": [
     {
-      "title": "Vocal Quest - AI-Driven Accessible Gaming",
-      "bodyText": "- University capstone project focused on **accessible gaming using voice commands and Natural Language Understanding**.\n - Worked on the **frontend, backend and UI/UX design** using React, Node.js, Express.js and MongoDB.\n - Implemented authentication, application routes and accessibility features for users with visual and motor disabilities.\n - Used **Web Speech API, Text-to-Speech and Web Audio** technologies.",
+      "featured": true,
+      "category": "Full-Stack Development",
+      "type": "E-Commerce Web Application",
+      "status": "In Progress",
+      "title": "ShopSphere",
+      "bodyText": "My main full-stack **e-commerce web application** built with a separated React frontend and Node.js/Express REST API backed by MongoDB.\n\n- Built RESTful product management endpoints (`GET`, `POST`, `PUT`, `DELETE`) with **case-insensitive search and category filtering**.\n- Designed a validated **MongoDB/Mongoose product schema** with pricing, stock, category, and image fields, plus a seed script.\n- Connected the **React + Vite** frontend to the backend via an Axios service layer with loading and error handling states.",
+      "links": [
+        {
+          "text": "GitHub",
+          "href": "https://github.com/Achinthabandara/ShopSphere"
+        }
+      ],
+      "tags": [
+        "React",
+        "Node.js",
+        "Express.js",
+        "MongoDB",
+        "Mongoose",
+        "Axios",
+        "REST API",
+        "Vite"
+      ]
+    },
+    {
+      "featured": true,
+      "category": "Capstone Project",
+      "type": "University Capstone Group Project",
+      "status": "Group Project · 2025–2026",
+      "title": "Vocal Quest",
+      "bodyText": "Collaborative **university capstone group project** focused on an **AI-driven, voice-controlled accessible gaming platform** for users with visual and motor disabilities.\n\n- Project features include voice control via the **Web Speech API**, text-to-speech narration, interactive branching storytelling, a 50-question quiz gatekeeper, progress saving, and achievements.\n- **My contributions:** Worked with the team on frontend, backend, and **UI/UX design** (authentication, routes, accessibility features, and Figma flows) using React, Node.js, Express.js, and MongoDB.",
       "links": [
         {
           "text": "Frontend",
@@ -24,6 +52,19 @@
       ]
     },
     {
+      "featured": true,
+      "category": "Web & Mobile Development",
+      "type": "Location-Based Vehicle Rental Marketplace",
+      "status": "Details Pending",
+      "title": "RentGo",
+      "bodyText": "A **location-based vehicle rental marketplace** designed to connect **vehicle owners and customers** across web and mobile platforms.\n\n- Focused on enabling owners to offer vehicles and customers to discover rental options by location.\n- Repository link, finalized tech stack, and screenshots will be added as verified project details are published.",
+      "tags": [
+        "Marketplace",
+        "Web & Mobile"
+      ]
+    },
+    {
+      "featured": false,
       "title": "Explore Ceylon",
       "bodyText": "- An ongoing hiking information website focused on **mountains and hiking destinations in Sri Lanka**.\n - Provides information about hiking routes, maps, videos, preparation and accommodation.\n - Built as a personal project to improve my **frontend development and web design skills**.",
       "links": [
@@ -39,8 +80,8 @@
         "Web Development"
       ]
     },
-    
     {
+      "featured": false,
       "title": "The Golden Plate",
       "bodyText": "- A Sri Lankan restaurant website designed to present local food and the restaurant experience.\n - Built the website using **HTML and CSS** with a focus on clean presentation and responsive design.",
       "tags": [

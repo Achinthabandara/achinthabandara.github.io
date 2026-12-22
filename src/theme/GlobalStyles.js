@@ -18,6 +18,8 @@ const GlobalStyles = createGlobalStyle`
     --border: ${({ theme }) => theme.cardBorderColor};
     --navbar-bg: ${({ theme }) => theme.navbarBackground};
     --timeline-line: ${({ theme }) => theme.timelineLineColor};
+    --glow1: ${({ theme }) => theme.glow1};
+    --glow2: ${({ theme }) => theme.glow2};
     --gradient: linear-gradient(135deg, var(--accent), var(--accent-2));
 
     /* Elevation */
@@ -61,11 +63,6 @@ const GlobalStyles = createGlobalStyle`
     --bs-body-bg: ${({ theme }) => theme.background};
     --bs-body-color: ${({ theme }) => theme.color};
     background-color: ${({ theme }) => theme.background};
-    background-image:
-      radial-gradient(48rem 48rem at 100% -8%, ${({ theme }) => theme.glow1}, transparent 60%),
-      radial-gradient(42rem 42rem at -10% 8%, ${({ theme }) => theme.glow2}, transparent 55%);
-    background-attachment: fixed;
-    background-repeat: no-repeat;
     color: ${({ theme }) => theme.color};
     transition: background-color 0.3s var(--ease), color 0.3s var(--ease);
   }

@@ -8,7 +8,7 @@ const ProjectCard = ({ project, featured = false }) => {
   return (
     <article
       className={`tile tile--interactive project-card ${
-        featured ? 'span-4 project-card--featured' : 'span-2'
+        featured ? 'span-6 project-card--featured' : 'span-3'
       }`}
     >
       {project?.image && (
@@ -17,8 +17,24 @@ const ProjectCard = ({ project, featured = false }) => {
         </div>
       )}
 
+      {(project?.category || project?.status) && (
+        <div className="project-card__meta">
+          {project.category && (
+            <span className="project-card__category">{project.category}</span>
+          )}
+          {project.status && (
+            <span className="project-card__status">{project.status}</span>
+          )}
+        </div>
+      )}
+
       <div className="project-card__body">
-        <h3 className="project-card__title">{project.title}</h3>
+        <div>
+          <h3 className="project-card__title">{project.title}</h3>
+          {project?.type && (
+            <p className="project-card__type">{project.type}</p>
+          )}
+        </div>
         <div className="project-card__text">{parseBodyText(project.bodyText)}</div>
       </div>
 
@@ -57,6 +73,9 @@ ProjectCard.propTypes = {
   project: PropTypes.shape({
     title: PropTypes.string.isRequired,
     bodyText: PropTypes.string.isRequired,
+    category: PropTypes.string,
+    type: PropTypes.string,
+    status: PropTypes.string,
     image: PropTypes.string,
     links: PropTypes.arrayOf(PropTypes.shape({
       text: PropTypes.string.isRequired,

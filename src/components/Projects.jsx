@@ -10,7 +10,6 @@ import '../css/projects.css';
 const Projects = (props) => {
   const { header } = props;
   const [data, setData] = useState(null);
-  const [showMore, setShowMore] = useState(false);
 
   useEffect(() => {
     fetch(endpoints.projects, {
@@ -21,7 +20,10 @@ const Projects = (props) => {
       .catch((err) => err);
   }, []);
 
-  const numberOfItems = showMore && data ? data.projects.length : 6;
+  const hasFeaturedFlag = data?.projects?.some((project) => project.featured === true);
+  const visibleProjects = hasFeaturedFlag
+    ? data.projects.filter((project) => project.featured === true)
+    : data?.projects || [];
 
   return (
     <>
@@ -30,7 +32,7 @@ const Projects = (props) => {
         <div className="section-content-container">
           <Fade triggerOnce>
             <div className="bento">
-              {data.projects?.slice(0, numberOfItems).map((project, index) => (
+              {visibleProjects.map((project, index) => (
                 <ProjectCard
                   key={project.title}
                   project={project}
@@ -39,18 +41,6 @@ const Projects = (props) => {
               ))}
             </div>
           </Fade>
-
-          {!showMore && data.projects?.length > numberOfItems && (
-            <div className="projects-more">
-              <button
-                type="button"
-                className="btn-pill btn-ghost"
-                onClick={() => setShowMore(true)}
-              >
-                Show more
-              </button>
-            </div>
-          )}
         </div>
       ) : <FallbackSpinner /> }
     </>

@@ -1,5 +1,7 @@
-import React from 'react';
+import React, { useContext } from 'react';
+import { ThemeContext } from 'styled-components';
 import NavBar from './components/NavBar';
+import Particles from './components/Particles';
 import Home from './components/Home';
 import About from './components/About';
 import Skills from './components/Skills';
@@ -8,34 +10,52 @@ import Experience from './components/Experience';
 import Projects from './components/Projects';
 
 function MainApp() {
+  const theme = useContext(ThemeContext);
+  const particleColor = theme?.bsPrimaryVariant === 'dark' ? '#ffffff' : '#111827';
+
   return (
     <div className="MainApp">
+      <div className="site-background" aria-hidden="true">
+        <Particles
+          key={particleColor}
+          particleColors={[particleColor]}
+          particleCount={200}
+          particleSpread={10}
+          speed={0.1}
+          particleBaseSize={100}
+          moveParticlesOnHover
+          alphaParticles={false}
+          disableRotation={false}
+          pixelRatio={1}
+        />
+      </div>
+
       <NavBar />
 
       <main className="main">
-        <div id="home">
+        <section id="home" className="page-section page-section--home">
           <Home />
-        </div>
+        </section>
 
-        <div id="about">
+        <section id="about" className="page-section">
           <About header="About" />
-        </div>
+        </section>
 
-        <div id="skills">
+        <section id="skills" className="page-section">
           <Skills header="Skills" />
-        </div>
+        </section>
 
-        <div id="education">
+        <section id="education" className="page-section">
           <Education header="Education" />
-        </div>
+        </section>
 
-        <div id="experience">
+        <section id="experience" className="page-section">
           <Experience header="Experience" />
-        </div>
+        </section>
 
-        <div id="projects">
-          <Projects header="Projects" />
-        </div>
+        <section id="projects" className="page-section">
+          <Projects header="Featured Projects" />
+        </section>
       </main>
     </div>
   );

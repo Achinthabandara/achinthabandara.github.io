@@ -28,11 +28,13 @@ function Education(props) {
             <div className="tl tl--education">
               {data.education?.map((item) => (
                 <div className="tl-item" key={item.cardTitle + item.title}>
-                  <div className="tl-node--icon">
-                    {item.icon && (
+                  {item.icon ? (
+                    <div className="tl-node--icon">
                       <img src={item.icon.src} alt={item.icon.alt} />
-                    )}
-                  </div>
+                    </div>
+                  ) : (
+                    <div className="tl-node--dot" />
+                  )}
                   <div className="tl-card">
                     <div className="tl-date">{item.title}</div>
                     <h3 className="tl-title">{item.cardTitle}</h3>

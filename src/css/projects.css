@@ -1,5 +1,5 @@
-/* Projects as a bento of tiles. The first card is featured (wider, taller
-   media); the rest are uniform two-column tiles. Tiles inherit .tile styling. */
+/* Projects as a bento of tiles. The first card (ShopSphere) spans the full
+   top row for prominence; the remaining two cards sit evenly side by side. */
 
 .project-card {
   display: flex;
@@ -10,7 +10,61 @@
   height: 100%;
 }
 
+.project-card--featured {
+  border-color: color-mix(in srgb, var(--accent) 32%, var(--border));
+  padding: var(--space-6);
+}
+
+.project-card--featured::after {
+  content: "";
+  position: absolute;
+  width: 22rem;
+  height: 22rem;
+  right: -8rem;
+  top: -8rem;
+  background: radial-gradient(closest-side, var(--accent-soft), transparent);
+  pointer-events: none;
+}
+
+.project-card__meta {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.project-card__category {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.project-card__status {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.04em;
+  color: var(--text-muted);
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  padding: 0.25em 0.75em;
+}
+
+.project-card__type {
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--text-muted);
+  margin: 4px 0 0;
+}
+
 .project-card__media {
+  position: relative;
+  z-index: 1;
   border-radius: var(--radius-md);
   overflow: hidden;
   aspect-ratio: 16 / 9;
@@ -34,6 +88,8 @@
 }
 
 .project-card__body {
+  position: relative;
+  z-index: 1;
   display: flex;
   flex-direction: column;
   gap: var(--space-3);
@@ -52,7 +108,7 @@
 }
 
 .project-card--featured .project-card__title {
-  font-size: 1.6rem;
+  font-size: 1.65rem;
 }
 
 .project-card__text {
@@ -61,11 +117,23 @@
   line-height: 1.6;
 }
 
-.project-card__text p:last-child {
+.project-card__text ul {
+  margin: var(--space-2) 0 0;
+  padding-left: 1.15rem;
+}
+
+.project-card__text li {
+  margin-bottom: var(--space-2);
+}
+
+.project-card__text p:last-child,
+.project-card__text li:last-child {
   margin-bottom: 0;
 }
 
 .project-card__footer {
+  position: relative;
+  z-index: 1;
   margin-top: auto;
   display: flex;
   flex-direction: column;
