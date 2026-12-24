@@ -8,6 +8,8 @@ const endpoints = {
   education: 'profile/education.json',
   experiences: 'profile/experiences.json',
   projects: 'profile/projects.json',
+  resume: 'profile/resume.json',
+  contact: 'profile/contact.json',
 };
 
 export default endpoints;

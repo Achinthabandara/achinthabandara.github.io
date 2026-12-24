@@ -55,12 +55,18 @@
       "featured": true,
       "category": "Web & Mobile Development",
       "type": "Location-Based Vehicle Rental Marketplace",
-      "status": "Details Pending",
+      "status": "Ongoing · 2026",
       "title": "RentGo",
-      "bodyText": "A **location-based vehicle rental marketplace** designed to connect **vehicle owners and customers** across web and mobile platforms.\n\n- Focused on enabling owners to offer vehicles and customers to discover rental options by location.\n- Repository link, finalized tech stack, and screenshots will be added as verified project details are published.",
+      "bodyText": "A **location-based vehicle rental marketplace** connecting **vehicle owners and customers** through a mobile application and web platform.\n\n- Designing web and mobile interfaces for vehicle listings, **location-based discovery**, filtering, and rental management.\n- Planning full-stack integrations for booking workflows, online payments, owner verification, ratings, **Google Maps**, and push notifications.",
       "tags": [
-        "Marketplace",
-        "Web & Mobile"
+        "React Native",
+        "TypeScript",
+        "Node.js",
+        "Express.js",
+        "PostgreSQL",
+        "PostGIS",
+        "Google Maps API",
+        "Firebase"
       ]
     },
     {

@@ -55,12 +55,16 @@
           "title": "Git"
         },
         {
-          "icon": "images/skills/docker.png",
-          "title": "Docker"
+          "icon": "images/skills/github.svg",
+          "title": "GitHub"
         },
         {
-          "icon": "images/skills/android-studio.png",
-          "title": "Android Studio"
+          "icon": "images/skills/figma.svg",
+          "title": "Figma"
+        },
+        {
+          "icon": "images/skills/xampp.svg",
+          "title": "XAMPP"
         }
       ]
     }

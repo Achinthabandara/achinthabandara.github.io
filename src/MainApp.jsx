@@ -8,6 +8,7 @@ import Skills from './components/Skills';
 import Education from './components/Education';
 import Experience from './components/Experience';
 import Projects from './components/Projects';
+import Resume from './components/Resume';
 
 function MainApp() {
   const theme = useContext(ThemeContext);
@@ -55,6 +56,10 @@ function MainApp() {
 
         <section id="projects" className="page-section">
           <Projects header="Featured Projects" />
+        </section>
+
+        <section id="resume" className="page-section">
+          <Resume header="Resume" />
         </section>
       </main>
     </div>

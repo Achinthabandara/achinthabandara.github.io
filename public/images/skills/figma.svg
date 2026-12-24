@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 38 57" width="48" height="48" role="img" aria-label="Figma">
+  <path fill="#F24E1E" d="M19 0H9.5A9.5 9.5 0 0 0 9.5 19H19V0Z" />
+  <path fill="#FF7262" d="M19 0H28.5A9.5 9.5 0 0 1 28.5 19H19V0Z" />
+  <path fill="#A259FF" d="M19 19H9.5A9.5 9.5 0 0 0 9.5 38H19V19Z" />
+  <circle cx="28.5" cy="28.5" r="9.5" fill="#1ABCFE" />
+  <path fill="#0ACF83" d="M9.5 57A9.5 9.5 0 0 0 19 47.5V38H9.5A9.5 9.5 0 0 0 9.5 57Z" />
+</svg>

@@ -1,5 +1,26 @@
 /* About as a bento: a wide bio tile beside a full-bleed portrait tile. */
 
+/* Keep the About heading positioned within the About section rather than
+   peeking into the initial desktop hero view, while preserving clean navbar
+   clearance when navigating to #about. */
+#about {
+  scroll-margin-top: -4.5rem;
+}
+
+#about .header {
+  margin-top: 5.5rem;
+}
+
+@media (max-width: 768px) {
+  #about {
+    scroll-margin-top: 0;
+  }
+
+  #about .header {
+    margin-top: 0;
+  }
+}
+
 .about-bio-tile {
   text-align: left;
   display: flex;

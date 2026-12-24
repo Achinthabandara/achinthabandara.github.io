@@ -1,5 +1,9 @@
 /* Skills as a bento: a wide intro tile over a row of category tiles. */
 
+#skills .header {
+  margin-top: 2px;
+}
+
 .skills-intro-tile {
   text-align: left;
 }

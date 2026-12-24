@@ -24,6 +24,16 @@
             "component": "Projects",
             "path": "/projects",
             "headerTitle": "Projects"
+        },
+        {
+            "component": "Resume",
+            "path": "/resume",
+            "headerTitle": "Resume"
+        },
+        {
+            "component": "Contact",
+            "path": "/contact",
+            "headerTitle": "Let's Connect"
         }
     ]
 }

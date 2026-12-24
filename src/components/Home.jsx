@@ -78,6 +78,17 @@ function Home() {
                 About me
               </a>
 
+              {data.resumeUrl && (
+                <a
+                  className="btn-pill btn-ghost"
+                  href={data.resumeUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  View CV
+                </a>
+              )}
+
             </div>
 
           </div>
@@ -90,7 +101,7 @@ function Home() {
             aria-label="Visit Achintha Bandara GitHub profile"
           >
             <img
-              src="/images/github.png"
+              src="images/github.png"
               alt="Achintha Bandara GitHub Profile"
             />
           </a>

@@ -1,9 +1,4 @@
 {
-  "logo": {
-    "source": "images/logo.jpg",
-    "height": 45,
-    "width": 50
-  },
   "sections": [
     {
       "title": "Home",
@@ -31,8 +26,11 @@
     },
     {
       "title": "Resume",
-      "href": "https://drive.google.com/file/d/13kaPsdMNDs4LV9g7m5-E5PTildp-yYf/view?usp=sharing",
-      "type": "link"
+      "href": "#resume"
+    },
+    {
+      "title": "Contact",
+      "href": "#contact"
     }
   ]
 }

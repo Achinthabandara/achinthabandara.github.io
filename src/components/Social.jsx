@@ -34,8 +34,8 @@ function Social() {
           network={social.network}
           bgColor={theme.socialIconBgColor}
           fgColor={theme.background}
-          target="_blank"
-          rel="noopener"
+          target={social.network === 'email' ? undefined : '_blank'}
+          rel={social.network === 'email' ? undefined : 'noopener noreferrer'}
         />
       )) : null}
     </div>

@@ -1,6 +1,16 @@
 /* Shared elegant timeline used by Experience and Education: a soft vertical
    rail with node markers and tile-style cards, matching the bento aesthetic. */
 
+/* Ensure the Experience heading clears the fixed navbar completely when
+   navigating to #experience on desktop and mobile. */
+#experience {
+  scroll-margin-top: 1.5rem;
+}
+
+#experience .header {
+  margin-top: 0.75rem;
+}
+
 .tl {
   position: relative;
   width: 100%;
